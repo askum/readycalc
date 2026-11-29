@@ -42,7 +42,8 @@ function card(article) {
 function section(block) {
   const paragraphs = block.paragraphs.map((text) => `<p>${escape(text)}</p>`).join('');
   const list = block.list?.length ? `<ul class="magazine-points">${block.list.map(({ title, text }) => `<li><h3>${escape(title)}</h3><p>${escape(text)}</p></li>`).join('')}</ul>` : '';
-  return `<section><h2>${escape(block.heading)}</h2>${paragraphs}${list}</section>`;
+  const image = block.image ? `<figure class="magazine-inline-image"><img src="${escape(block.image.src)}" alt="${escape(block.image.alt)}" width="${block.image.width || 800}" height="${block.image.height || 450}" loading="lazy"><figcaption>${escape(block.image.caption || block.image.alt)}</figcaption></figure>` : '';
+  return `<section><h2>${escape(block.heading)}</h2>${image}${paragraphs}${list}</section>`;
 }
 
 function detail(article) {

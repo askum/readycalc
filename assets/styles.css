@@ -243,6 +243,9 @@ input[type="range"]:disabled { cursor: not-allowed; opacity: .58; }
 .magazine-article { max-width: 840px; margin-inline: auto; }
 .magazine-cover { margin: 0 0 42px; overflow: hidden; border-radius: var(--radius); background: var(--surface-2); }
 .magazine-cover img { display: block; width: 100%; height: auto; }
+.magazine-inline-image { margin: 32px 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+.magazine-inline-image img { display: block; width: 100%; height: auto; }
+.magazine-inline-image figcaption { padding: 12px 18px; font-size: 0.9rem; color: var(--muted); text-align: center; border-top: 1px solid var(--line); background: var(--surface-2); font-weight: 500; }
 .magazine-article > section { margin-block: 42px; }
 .magazine-article h2 { margin-bottom: 18px; }
 .magazine-article > section p { color: var(--muted); font-size: 1.04rem; line-height: 1.85; }

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="70" fill="#1e293b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">1억 원 대출 실전 시뮬레이션 (금리 연 4.0%, 30년 만기)</text>
+
+  <!-- Table Container -->
+  <g transform="translate(40, 95)">
+    <!-- Table Header -->
+    <rect x="0" y="0" width="720" height="44" rx="8" fill="#e2e8f0" />
+    <path d="M0 36 h720 v8 h-720 z" fill="#e2e8f0" />
+    <text x="140" y="27" fill="#334155" font-size="14" font-weight="bold" text-anchor="middle">구분 항목</text>
+    <text x="360" y="27" fill="#087f5b" font-size="15" font-weight="bold" text-anchor="middle">원리금균등분할상환</text>
+    <text x="580" y="27" fill="#1d4ed8" font-size="15" font-weight="bold" text-anchor="middle">원금균등분할상환</text>
+
+    <!-- Row 1: 1회차(첫 달) 납입액 -->
+    <rect x="0" y="44" width="720" height="48" fill="#ffffff" />
+    <line x1="0" y1="92" x2="720" y2="92" stroke="#e2e8f0" />
+    <text x="140" y="74" fill="#475569" font-size="14" font-weight="600" text-anchor="middle">1회차 (첫 달) 납입액</text>
+    <text x="360" y="74" fill="#087f5b" font-size="16" font-weight="bold" text-anchor="middle">477,415원</text>
+    <text x="580" y="74" fill="#dc2626" font-size="16" font-weight="bold" text-anchor="middle">611,111원 <tspan font-size="12" fill="#ef4444">(+13.4만원)</tspan></text>
+
+    <!-- Row 2: 10년 차 (120회) 납입액 -->
+    <rect x="0" y="92" width="720" height="48" fill="#f8fafc" />
+    <line x1="0" y1="140" x2="720" y2="140" stroke="#e2e8f0" />
+    <text x="140" y="122" fill="#475569" font-size="14" text-anchor="middle">10년 차 월 납입액</text>
+    <text x="360" y="122" fill="#0f172a" font-size="15" text-anchor="middle">477,415원</text>
+    <text x="580" y="122" fill="#0f172a" font-size="15" text-anchor="middle">500,000원</text>
+
+    <!-- Row 3: 20년 차 (240회) 납입액 -->
+    <rect x="0" y="140" width="720" height="48" fill="#ffffff" />
+    <line x1="0" y1="188" x2="720" y2="188" stroke="#e2e8f0" />
+    <text x="140" y="170" fill="#475569" font-size="14" text-anchor="middle">20년 차 월 납입액</text>
+    <text x="360" y="170" fill="#0f172a" font-size="15" text-anchor="middle">477,415원</text>
+    <text x="580" y="170" fill="#1d4ed8" font-size="15" font-weight="bold" text-anchor="middle">388,889원 <tspan font-size="12" fill="#10b981">(-8.9만원)</tspan></text>
+
+    <!-- Row 4: 360회 (마지막 달) -->
+    <rect x="0" y="188" width="720" height="48" fill="#f8fafc" />
+    <line x1="0" y1="236" x2="720" y2="236" stroke="#e2e8f0" />
+    <text x="140" y="218" fill="#475569" font-size="14" text-anchor="middle">마지막 달 (360회)</text>
+    <text x="360" y="218" fill="#0f172a" font-size="15" text-anchor="middle">477,415원</text>
+    <text x="580" y="218" fill="#1d4ed8" font-size="15" font-weight="bold" text-anchor="middle">278,704원</text>
+
+    <!-- Row 5: 총 납부 이자 (Highlight) -->
+    <rect x="0" y="236" width="720" height="58" rx="8" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2" />
+    <text x="140" y="271" fill="#065f46" font-size="15" font-weight="bold" text-anchor="middle">총 납부 이자</text>
+    <text x="360" y="271" fill="#047857" font-size="18" font-weight="bold" text-anchor="middle">71,869,510원</text>
+    <text x="580" y="271" fill="#1e40af" font-size="18" font-weight="bold" text-anchor="middle">60,166,667원 <tspan font-size="12" fill="#059669">(약 1,170만원 절감)</tspan></text>
+  </g>
+
+  <!-- Summary Note Footer -->
+  <g transform="translate(40, 400)">
+    <rect x="0" y="0" width="720" height="36" rx="6" fill="#f1f5f9" />
+    <text x="360" y="22" fill="#64748b" font-size="12" text-anchor="middle">※ 원금균등은 첫 달 부담이 약 28% 크지만, 전체 대출 기간 동안 약 1,170만 원의 이자를 아낄 수 있습니다.</text>
+  </g>
+</svg>

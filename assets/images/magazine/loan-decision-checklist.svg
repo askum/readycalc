@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="70" fill="#087f5b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">내 월급에 맞는 대출 상환 방식 선택 3단계 체크</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(40, 95)">
+    <rect x="0" y="0" width="720" height="85" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="45" cy="42" r="22" fill="#e6fcf5" />
+    <text x="45" y="48" fill="#087f5b" font-size="16" font-weight="bold" text-anchor="middle">1</text>
+    
+    <text x="85" y="34" fill="#0f172a" font-size="16" font-weight="bold">현재 월급에서 첫 달 상환액을 감당할 수 있는가?</text>
+    <text x="85" y="58" fill="#64748b" font-size="13">원금균등은 첫 달 부담이 25~30% 더 높습니다. 월 고정지출 후 저축 여력이 충분한지 점검하세요.</text>
+
+    <rect x="580" y="24" width="120" height="36" rx="6" fill="#f1f5f9" />
+    <text x="640" y="46" fill="#334155" font-size="12" font-weight="bold" text-anchor="middle">여유 부족 시 원리금</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(40, 195)">
+    <rect x="0" y="0" width="720" height="85" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="45" cy="42" r="22" fill="#eff6ff" />
+    <text x="45" y="48" fill="#2563eb" font-size="16" font-weight="bold" text-anchor="middle">2</text>
+    
+    <text x="85" y="34" fill="#0f172a" font-size="16" font-weight="bold">DSR 규제 한도를 최대로 받아야 하는가?</text>
+    <text x="85" y="58" fill="#64748b" font-size="13">DSR은 첫해 연간 원리금 상환액으로 계산되므로, 첫 회차가 낮은 원리금균등이 대출 한도가 더 많이 나옵니다.</text>
+
+    <rect x="580" y="24" width="120" height="36" rx="6" fill="#eff6ff" />
+    <text x="640" y="46" fill="#1d4ed8" font-size="12" font-weight="bold" text-anchor="middle">한도 극대화: 원리금</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(40, 295)">
+    <rect x="0" y="0" width="720" height="85" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="45" cy="42" r="22" fill="#fef3c7" />
+    <text x="45" y="48" fill="#d97706" font-size="16" font-weight="bold" text-anchor="middle">3</text>
+    
+    <text x="85" y="34" fill="#0f172a" font-size="16" font-weight="bold">향후 3~5년 내 중도상환이나 갈아타기 계획이 있는가?</text>
+    <text x="85" y="58" fill="#64748b" font-size="13">단기간만 유지하고 상환할 예정이라면, 원금균등의 30년 총이자 절감 효과를 체감하기 어렵습니다.</text>
+
+    <rect x="580" y="24" width="120" height="36" rx="6" fill="#fef3c7" />
+    <text x="640" y="46" fill="#b45309" font-size="12" font-weight="bold" text-anchor="middle">단기 보유: 원리금</text>
+  </g>
+
+  <!-- Final Summary Pill -->
+  <g transform="translate(40, 395)">
+    <rect x="0" y="0" width="720" height="42" rx="8" fill="#e6fcf5" stroke="#087f5b" stroke-width="1.5" />
+    <text x="360" y="26" fill="#087f5b" font-size="14" font-weight="bold" text-anchor="middle">결론: 총이자 1천만원 절감이 목표라면 원금균등, 월 현금흐름 안정과 대출 한도가 우선이라면 원리금균등!</text>
+  </g>
+</svg>
