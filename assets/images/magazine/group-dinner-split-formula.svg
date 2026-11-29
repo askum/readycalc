@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#087f5b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">모임 회식비 분쟁 없는 공정 정산 2단 분리 공식</text>
+
+  <g transform="translate(40, 95)">
+    <!-- Wrong Way Box -->
+    <rect x="0" y="0" width="345" height="150" rx="10" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" />
+    <rect x="0" y="0" width="345" height="38" rx="10" fill="#fef2f2" />
+    <path d="M0 26 h345 v12 h-345 z" fill="#fef2f2" />
+    <text x="20" y="25" fill="#dc2626" font-size="15" font-weight="bold">❌ 갈등을 유발하는 무조건 n분의 1</text>
+    <text x="20" y="65" fill="#334155" font-size="13" font-weight="bold">총 결제금액 ÷ 참석자 전원</text>
+    <text x="20" y="90" fill="#64748b" font-size="12">• 술 한 방울 안 마신 사람도 술값 동일 부담</text>
+    <text x="20" y="110" fill="#64748b" font-size="12">• 1차 끝나갈 때 온 늦참자도 전액 부담</text>
+    <text x="20" y="130" fill="#ef4444" font-size="12">• 비음주자·늦참자의 불만과 모임 이탈 원인</text>
+
+    <!-- Right Way Box -->
+    <rect x="375" y="0" width="345" height="150" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.5" />
+    <rect x="375" y="0" width="345" height="38" rx="10" fill="#ecfdf5" />
+    <path d="M375 26 h345 v12 h-345 z" fill="#ecfdf5" />
+    <text x="395" y="25" fill="#047857" font-size="15" font-weight="bold">✅ 합리적인 식사비 / 주류비 분리</text>
+    <text x="395" y="65" fill="#334155" font-size="13" font-weight="bold">[기본 안주·식사비] + [주류·음료비]</text>
+    <text x="395" y="90" fill="#64748b" font-size="12">• 안주·식사비: 전체 참석자 수로 n분의 1</text>
+    <text x="395" y="110" fill="#64748b" font-size="12">• 주류·음료비: 술 마신 인원끼리만 n분의 1</text>
+    <text x="395" y="130" fill="#047857" font-size="12">• 모두가 납득하는 투명하고 공정한 정산</text>
+
+    <!-- Visual Flow Diagram -->
+    <rect x="0" y="170" width="720" height="150" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="20" y="190" width="180" height="110" rx="8" fill="#f1f5f9" />
+    <text x="110" y="235" fill="#1e293b" font-size="16" font-weight="bold" text-anchor="middle">영수증 확인</text>
+    <text x="110" y="260" fill="#64748b" font-size="12" text-anchor="middle">식사 / 주류 분리</text>
+
+    <!-- Arrow 1 -->
+    <text x="225" y="250" fill="#087f5b" font-size="24" font-weight="bold">→</text>
+
+    <!-- Center Cards -->
+    <rect x="250" y="190" width="220" height="50" rx="6" fill="#eff6ff" stroke="#bfdbfe" />
+    <text x="360" y="215" fill="#1d4ed8" font-size="13" font-weight="bold" text-anchor="middle">① 식사비: 200,000원</text>
+    <text x="360" y="232" fill="#64748b" font-size="11" text-anchor="middle">10명 전체 ÷ 10 = 20,000원</text>
+
+    <rect x="250" y="250" width="220" height="50" rx="6" fill="#fef2f2" stroke="#fca5a5" />
+    <text x="360" y="275" fill="#dc2626" font-size="13" font-weight="bold" text-anchor="middle">② 주류비: 70,000원</text>
+    <text x="360" y="292" fill="#64748b" font-size="11" text-anchor="middle">음주자 7명만 ÷ 7 = 10,000원</text>
+
+    <!-- Arrow 2 -->
+    <text x="495" y="250" fill="#087f5b" font-size="24" font-weight="bold">→</text>
+
+    <!-- Final Result Card -->
+    <rect x="520" y="190" width="180" height="110" rx="8" fill="#ecfdf5" stroke="#a7f3d0" />
+    <text x="610" y="225" fill="#047857" font-size="14" font-weight="bold" text-anchor="middle">최종 송금 금액</text>
+    <text x="610" y="250" fill="#1e293b" font-size="13" text-anchor="middle">비음주자: <tspan font-weight="bold">20,000원</tspan></text>
+    <text x="610" y="275" fill="#1e293b" font-size="13" text-anchor="middle">음주자: <tspan font-weight="bold">30,000원</tspan></text>
+  </g>
+</svg>

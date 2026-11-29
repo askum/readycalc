@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#087f5b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">겨울철 난방 가전 소비전력(W) 및 월 전기요금 비교</text>
+
+  <!-- Comparison Bar Cards -->
+  <g transform="translate(40, 95)">
+    <!-- Appliance 1: 전기히터 (Danger) -->
+    <rect x="0" y="0" width="720" height="68" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" />
+    <rect x="0" y="0" width="160" height="68" rx="8" fill="#fef2f2" />
+    <path d="M150 0 h10 v68 h-10 z" fill="#fef2f2" />
+    <text x="80" y="32" fill="#dc2626" font-size="15" font-weight="bold" text-anchor="middle">전기히터·온풍기</text>
+    <text x="80" y="52" fill="#ef4444" font-size="12" text-anchor="middle">소비전력 2,000W</text>
+    
+    <text x="180" y="30" fill="#334155" font-size="14" font-weight="bold">하루 8시간 가동 시: 월 480 kWh 소비</text>
+    <text x="180" y="52" fill="#64748b" font-size="12">가정용 누진제 단독 적용 시</text>
+    <text x="560" y="40" fill="#dc2626" font-size="18" font-weight="bold">월 약 12~15만 원</text>
+
+    <!-- Appliance 2: 온수매트 (Moderate) -->
+    <rect x="0" y="80" width="720" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="0" y="0" width="160" height="68" rx="8" fill="#eff6ff" transform="translate(0, 80)" />
+    <path d="M150 0 h10 v68 h-10 z" fill="#eff6ff" transform="translate(0, 80)" />
+    <text x="80" y="112" fill="#1d4ed8" font-size="15" font-weight="bold" text-anchor="middle">온수매트 (2인용)</text>
+    <text x="80" y="132" fill="#2563eb" font-size="12" text-anchor="middle">소비전력 250W</text>
+    
+    <text x="180" y="110" fill="#334155" font-size="14" font-weight="bold">하루 8시간 가동 시: 월 60 kWh 소비</text>
+    <text x="180" y="132" fill="#64748b" font-size="12">설정온도 도달 후 가동률 50~60% 감안</text>
+    <text x="560" y="120" fill="#1d4ed8" font-size="18" font-weight="bold">월 약 1.2~1.8만 원</text>
+
+    <!-- Appliance 3: 전기장판 (Economical) -->
+    <rect x="0" y="160" width="720" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="0" y="0" width="160" height="68" rx="8" fill="#ecfdf5" transform="translate(0, 160)" />
+    <path d="M150 0 h10 v68 h-10 z" fill="#ecfdf5" transform="translate(0, 160)" />
+    <text x="80" y="192" fill="#047857" font-size="15" font-weight="bold" text-anchor="middle">전기장판 (1인용)</text>
+    <text x="80" y="212" fill="#059669" font-size="12" text-anchor="middle">소비전력 140W</text>
+    
+    <text x="180" y="190" fill="#334155" font-size="14" font-weight="bold">하루 8시간 가동 시: 월 33.6 kWh 소비</text>
+    <text x="180" y="212" fill="#64748b" font-size="12">온도조절기 비례제어 시 실소비량 절감</text>
+    <text x="560" y="200" fill="#047857" font-size="18" font-weight="bold">월 약 7천~9천 원</text>
+
+    <!-- Appliance 4: 전기요/담요 (Super Saver) -->
+    <rect x="0" y="240" width="720" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="0" y="0" width="160" height="68" rx="8" fill="#f8fafc" transform="translate(0, 240)" />
+    <path d="M150 0 h10 v68 h-10 z" fill="#f8fafc" transform="translate(0, 240)" />
+    <text x="80" y="272" fill="#475569" font-size="15" font-weight="bold" text-anchor="middle">초절전 전기요</text>
+    <text x="80" y="292" fill="#64748b" font-size="12" text-anchor="middle">소비전력 60W</text>
+    
+    <text x="180" y="270" fill="#334155" font-size="14" font-weight="bold">하루 8시간 가동 시: 월 14.4 kWh 소비</text>
+    <text x="180" y="292" fill="#64748b" font-size="12">침대 패드 아래 단열 시 최적의 가성비</text>
+    <text x="560" y="280" fill="#0f172a" font-size="18" font-weight="bold">월 약 3천~4천 원</text>
+  </g>
+</svg>

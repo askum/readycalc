@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#1e293b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">주택용 전기요금 누진제 3단계 및 요금 폭탄 구조</text>
+
+  <!-- 3 Steps Visual -->
+  <g transform="translate(40, 105)">
+    <!-- Step 1 -->
+    <rect x="0" y="160" width="220" height="150" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2" />
+    <text x="110" y="195" fill="#047857" font-size="18" font-weight="bold" text-anchor="middle">1구간 (기본)</text>
+    <text x="110" y="225" fill="#065f46" font-size="15" text-anchor="middle">월 300 kWh 이하</text>
+    <line x1="20" y1="240" x2="200" y2="240" stroke="#a7f3d0" />
+    <text x="110" y="270" fill="#047857" font-size="22" font-weight="bold" text-anchor="middle">120.0원 <tspan font-size="14">/kWh</tspan></text>
+    <text x="110" y="295" fill="#64748b" font-size="12" text-anchor="middle">기본요금: 910원</text>
+
+    <!-- Step 2 -->
+    <rect x="250" y="80" width="220" height="230" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2" />
+    <text x="360" y="115" fill="#1d4ed8" font-size="18" font-weight="bold" text-anchor="middle">2구간 (일반 가정)</text>
+    <text x="360" y="145" fill="#1e40af" font-size="15" text-anchor="middle">301 ~ 450 kWh</text>
+    <line x1="270" y1="160" x2="450" y2="160" stroke="#bfdbfe" />
+    <text x="360" y="195" fill="#1d4ed8" font-size="24" font-weight="bold" text-anchor="middle">214.6원 <tspan font-size="14">/kWh</tspan></text>
+    <text x="360" y="225" fill="#2563eb" font-size="13" font-weight="bold" text-anchor="middle">단가 1.8배 증가!</text>
+    <text x="360" y="255" fill="#64748b" font-size="12" text-anchor="middle">기본요금: 1,600원</text>
+    <text x="360" y="295" fill="#475569" font-size="11" text-anchor="middle">온수매트 추가 시 진입 구간</text>
+
+    <!-- Step 3 -->
+    <rect x="500" y="0" width="220" height="310" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2" />
+    <text x="610" y="35" fill="#dc2626" font-size="18" font-weight="bold" text-anchor="middle">3구간 (요금 폭탄)</text>
+    <text x="610" y="65" fill="#991b1b" font-size="15" text-anchor="middle">450 kWh 초과</text>
+    <line x1="520" y1="80" x2="700" y2="80" stroke="#fca5a5" />
+    <text x="610" y="115" fill="#dc2626" font-size="26" font-weight="bold" text-anchor="middle">307.3원 <tspan font-size="14">/kWh</tspan></text>
+    <text x="610" y="145" fill="#b91c1c" font-size="14" font-weight="bold" text-anchor="middle">1구간 대비 단가 2.6배!</text>
+    <text x="610" y="175" fill="#64748b" font-size="12" text-anchor="middle">기본요금: 7,300원 (8배 급증)</text>
+    <rect x="515" y="200" width="190" height="90" rx="6" fill="#ffffff" />
+    <text x="610" y="225" fill="#dc2626" font-size="12" font-weight="bold" text-anchor="middle">전기히터 사용 시 위험</text>
+    <text x="610" y="248" fill="#475569" font-size="11" text-anchor="middle">냉장고, TV 등 기존 가전 위에</text>
+    <text x="610" y="268" fill="#475569" font-size="11" text-anchor="middle">온열기 가동 시 3구간 진입</text>
+  </g>
+</svg>

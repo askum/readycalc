@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#087f5b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">겨울철 난방비 30% 아끼는 실전 골든룰 3가지</text>
+
+  <g transform="translate(40, 95)">
+    <!-- Tip 1 -->
+    <rect x="0" y="0" width="720" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="45" cy="46" r="22" fill="#e6fcf5" />
+    <text x="45" y="52" fill="#087f5b" font-size="16" font-weight="bold" text-anchor="middle">1</text>
+    <text x="85" y="36" fill="#0f172a" font-size="16" font-weight="bold">보일러는 외출·온돌모드(18~20℃) + 잠자리만 온수매트 활용</text>
+    <text x="85" y="60" fill="#475569" font-size="13">보일러를 껐다 켜면 차가워진 배관을 데우느라 가스비가 폭등합니다. 실내온도 18~20℃ 유지 후 취침 시에만 전기장판을 켜세요.</text>
+
+    <!-- Tip 2 -->
+    <rect x="0" y="108" width="720" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="45" cy="46" r="22" fill="#eff6ff" />
+    <text x="45" y="52" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">2</text>
+    <text x="85" y="36" fill="#0f172a" font-size="16" font-weight="bold">전기장판 아래에 얇은 요나 단열패드를 반드시 깔아두기</text>
+    <text x="85" y="60" fill="#475569" font-size="13">매트리스나 바닥으로 빠져나가는 열 손실을 막으면, 온도 설정을 '중(3단)'에서 '취침(1~2단)'으로 낮춰도 온기가 오래 지속됩니다.</text>
+
+    <!-- Tip 3 -->
+    <rect x="0" y="216" width="720" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="45" cy="46" r="22" fill="#fef3c7" />
+    <text x="45" y="52" fill="#d97706" font-size="16" font-weight="bold" text-anchor="middle">3</text>
+    <text x="85" y="36" fill="#0f172a" font-size="16" font-weight="bold">가습기를 함께 틀어 실내 습도 40~60% 유지하기</text>
+    <text x="85" y="60" fill="#475569" font-size="13">공기 중 수분이 열을 오래 품어주어 공기 순환이 빨라집니다. 체감 온도가 2~3℃ 올라가 난방 온도를 1도 낮출 수 있습니다.</text>
+  </g>
+</svg>

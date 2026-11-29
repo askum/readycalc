@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#087f5b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">총무를 위한 카카오톡 정산 공지 템플릿</text>
+
+  <g transform="translate(60, 95)">
+    <!-- Chat Bubble Card -->
+    <rect x="0" y="0" width="680" height="320" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+    <rect x="0" y="0" width="680" height="42" rx="14" fill="#fee500" />
+    <path d="M0 30 h680 v12 h-680 z" fill="#fee500" />
+    <text x="340" y="27" fill="#3c1e1e" font-size="15" font-weight="bold" text-anchor="middle">📢 연말 모임 회식비 정산 안내 (총무 공지문)</text>
+
+    <!-- Message Contents -->
+    <text x="30" y="70" fill="#1e293b" font-size="14" font-weight="bold">안녕하세요 여러분! 오늘 다들 즐거우셨나요? 정산 내역 투명하게 공유합니다 :)</text>
+    
+    <rect x="30" y="85" width="620" height="150" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+    <text x="50" y="112" fill="#334155" font-size="13" font-weight="bold">🧾 1차 삼겹살집: 총 240,000원 (8명 참가)</text>
+    <text x="70" y="132" fill="#64748b" font-size="12">• 고기·식사 16만 원 (8명 균등 = 인당 20,000원)</text>
+    <text x="70" y="150" fill="#64748b" font-size="12">• 소주·맥주 8만 원 (음주 6명 균등 = 인당 13,300원)</text>
+
+    <text x="50" y="178" fill="#334155" font-size="13" font-weight="bold">🍺 2차 호프집: 총 120,000원 (6명 참가)</text>
+    <text x="70" y="198" fill="#64748b" font-size="12">• 마른안주 + 생맥주 (참가자 6명 균등 = 인당 20,000원)</text>
+    <text x="70" y="216" fill="#64748b" font-size="12">※ 비음주자(운전자)분은 1+2차 주류비 전액 면제해 드렸습니다!</text>
+
+    <!-- Bank Info -->
+    <rect x="30" y="248" width="620" height="52" rx="8" fill="#e6fcf5" stroke="#a7f3d0" />
+    <text x="50" y="272" fill="#065f46" font-size="13" font-weight="bold">송금 계좌: 카카오뱅크 3333-XX-XXXXXXX (예금주: 총무)</text>
+    <text x="50" y="290" fill="#047857" font-size="12">👉 금액: [음주 풀참석] 53,300원 / [비음주 풀참석] 30,000원 / [1차만] 33,300원</text>
+  </g>
+</svg>

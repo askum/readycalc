@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#1e293b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">1차·2차 및 늦참자/조퇴자 실전 정산 시뮬레이션 표</text>
+
+  <g transform="translate(40, 95)">
+    <!-- Header -->
+    <rect x="0" y="0" width="720" height="44" rx="8" fill="#e2e8f0" />
+    <path d="M0 36 h720 v8 h-720 z" fill="#e2e8f0" />
+    <text x="100" y="27" fill="#334155" font-size="14" font-weight="bold" text-anchor="middle">참석자 유형</text>
+    <text x="250" y="27" fill="#64748b" font-size="14" font-weight="bold" text-anchor="middle">1차 식사 (총 24만원/8명)</text>
+    <text x="430" y="27" fill="#64748b" font-size="14" font-weight="bold" text-anchor="middle">2차 호프 (총 12만원/6명)</text>
+    <text x="610" y="27" fill="#087f5b" font-size="14" font-weight="bold" text-anchor="middle">최종 납부액</text>
+
+    <!-- Row 1: 풀참석 음주자 (A~D 4명) -->
+    <rect x="0" y="44" width="720" height="52" fill="#ffffff" />
+    <line x1="0" y1="96" x2="720" y2="96" stroke="#e2e8f0" />
+    <text x="100" y="75" fill="#0f172a" font-size="14" font-weight="bold" text-anchor="middle">1+2차 풀참석 (음주)</text>
+    <text x="250" y="75" fill="#475569" font-size="14" text-anchor="middle">30,000원</text>
+    <text x="430" y="75" fill="#475569" font-size="14" text-anchor="middle">20,000원</text>
+    <text x="610" y="75" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">50,000원</text>
+
+    <!-- Row 2: 1차만 참석 (조퇴자 E, F) -->
+    <rect x="0" y="96" width="720" height="52" fill="#f8fafc" />
+    <line x1="0" y1="148" x2="720" y2="148" stroke="#e2e8f0" />
+    <text x="100" y="127" fill="#0f172a" font-size="14" font-weight="bold" text-anchor="middle">1차만 참석 (조퇴)</text>
+    <text x="250" y="127" fill="#475569" font-size="14" text-anchor="middle">30,000원</text>
+    <text x="430" y="127" fill="#94a3b8" font-size="14" text-anchor="middle">- (미참석)</text>
+    <text x="610" y="127" fill="#0f172a" font-size="16" font-weight="bold" text-anchor="middle">30,000원</text>
+
+    <!-- Row 3: 2차부터 합류 (늦참자 G) -->
+    <rect x="0" y="148" width="720" height="52" fill="#ffffff" />
+    <line x1="0" y1="200" x2="720" y2="200" stroke="#e2e8f0" />
+    <text x="100" y="179" fill="#0f172a" font-size="14" font-weight="bold" text-anchor="middle">2차 늦참자</text>
+    <text x="250" y="179" fill="#94a3b8" font-size="14" text-anchor="middle">- (미참석)</text>
+    <text x="430" y="179" fill="#475569" font-size="14" text-anchor="middle">20,000원</text>
+    <text x="610" y="179" fill="#0f172a" font-size="16" font-weight="bold" text-anchor="middle">20,000원</text>
+
+    <!-- Row 4: 풀참석 비음주자 (H 운전자) -->
+    <rect x="0" y="200" width="720" height="52" fill="#ecfdf5" />
+    <line x1="0" y1="252" x2="720" y2="252" stroke="#a7f3d0" />
+    <text x="100" y="231" fill="#047857" font-size="14" font-weight="bold" text-anchor="middle">풀참석 (비음주·운전)</text>
+    <text x="250" y="231" fill="#065f46" font-size="13" text-anchor="middle">식사비 20,000원</text>
+    <text x="430" y="231" fill="#065f46" font-size="13" text-anchor="middle">안주비 10,000원</text>
+    <text x="610" y="231" fill="#047857" font-size="16" font-weight="bold" text-anchor="middle">30,000원 <tspan font-size="11">(-2만원 할인)</tspan></text>
+
+    <!-- Summary Box -->
+    <rect x="0" y="265" width="720" height="55" rx="8" fill="#eff6ff" stroke="#bfdbfe" />
+    <text x="360" y="298" fill="#1e40af" font-size="13" font-weight="bold" text-anchor="middle">※ 차수별 인원 체크와 비음주 배려만으로도 불만 없는 완벽한 정산이 완성됩니다.</text>
+  </g>
+</svg>

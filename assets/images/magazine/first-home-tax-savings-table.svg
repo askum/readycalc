@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#1e293b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">주택 가격대별 생애최초 취득세 감면 전후 실납부액 비교</text>
+
+  <g transform="translate(40, 95)">
+    <rect x="0" y="0" width="720" height="44" rx="8" fill="#e2e8f0" />
+    <path d="M0 36 h720 v8 h-720 z" fill="#e2e8f0" />
+    <text x="120" y="27" fill="#334155" font-size="14" font-weight="bold" text-anchor="middle">매매가격(취득가액)</text>
+    <text x="310" y="27" fill="#64748b" font-size="14" font-weight="bold" text-anchor="middle">기본 취득세 (세율)</text>
+    <text x="490" y="27" fill="#087f5b" font-size="14" font-weight="bold" text-anchor="middle">생애최초 감면액</text>
+    <text x="635" y="27" fill="#1d4ed8" font-size="14" font-weight="bold" text-anchor="middle">최종 납부 세액</text>
+
+    <!-- Row 1: 2억원 -->
+    <rect x="0" y="44" width="720" height="52" fill="#ffffff" />
+    <line x1="0" y1="96" x2="720" y2="96" stroke="#e2e8f0" />
+    <text x="120" y="76" fill="#0f172a" font-size="15" font-weight="bold" text-anchor="middle">2억 원</text>
+    <text x="310" y="76" fill="#475569" font-size="14" text-anchor="middle">200만 원 (1.0%)</text>
+    <text x="490" y="76" fill="#087f5b" font-size="15" font-weight="bold" text-anchor="middle">- 200만 원 (전액)</text>
+    <text x="635" y="76" fill="#059669" font-size="16" font-weight="bold" text-anchor="middle">0원 (전액 면제)</text>
+
+    <!-- Row 2: 4억원 -->
+    <rect x="0" y="96" width="720" height="52" fill="#f8fafc" />
+    <line x1="0" y1="148" x2="720" y2="148" stroke="#e2e8f0" />
+    <text x="120" y="128" fill="#0f172a" font-size="15" font-weight="bold" text-anchor="middle">4억 원</text>
+    <text x="310" y="128" fill="#475569" font-size="14" text-anchor="middle">400만 원 (1.0%)</text>
+    <text x="490" y="128" fill="#087f5b" font-size="15" font-weight="bold" text-anchor="middle">- 200만 원</text>
+    <text x="635" y="128" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">200만 원 (50% 감면)</text>
+
+    <!-- Row 3: 7억원 -->
+    <rect x="0" y="148" width="720" height="52" fill="#ffffff" />
+    <line x1="0" y1="200" x2="720" y2="200" stroke="#e2e8f0" />
+    <text x="120" y="180" fill="#0f172a" font-size="15" font-weight="bold" text-anchor="middle">7억 원</text>
+    <text x="310" y="180" fill="#475569" font-size="14" text-anchor="middle">1,167만 원 (1.67%)</text>
+    <text x="490" y="180" fill="#087f5b" font-size="15" font-weight="bold" text-anchor="middle">- 200만 원</text>
+    <text x="635" y="180" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">967만 원</text>
+
+    <!-- Row 4: 10억원 -->
+    <rect x="0" y="200" width="720" height="52" fill="#f8fafc" />
+    <line x1="0" y1="252" x2="720" y2="252" stroke="#e2e8f0" />
+    <text x="120" y="232" fill="#0f172a" font-size="15" font-weight="bold" text-anchor="middle">10억 원</text>
+    <text x="310" y="232" fill="#475569" font-size="14" text-anchor="middle">3,000만 원 (3.0%)</text>
+    <text x="490" y="232" fill="#087f5b" font-size="15" font-weight="bold" text-anchor="middle">- 200만 원</text>
+    <text x="635" y="232" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">2,800만 원</text>
+
+    <!-- Summary Box -->
+    <rect x="0" y="265" width="720" height="55" rx="8" fill="#eff6ff" stroke="#bfdbfe" />
+    <text x="360" y="298" fill="#1e40af" font-size="13" font-weight="bold" text-anchor="middle">※ 지방교육세(취득세의 10%)도 감면된 세액에 맞춰 함께 줄어들어 실질 혜택은 최대 220만 원 수준입니다.</text>
+  </g>
+</svg>

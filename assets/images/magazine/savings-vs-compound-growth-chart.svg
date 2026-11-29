@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#f8fafc; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Pretendard', sans-serif;">
+  <rect x="0" y="0" width="800" height="70" fill="#087f5b" />
+  <text x="400" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">월 100만 원 저축 시 10년 자산 형성 격차 (원금 vs 복리)</text>
+
+  <g transform="translate(40, 95)">
+    <!-- 3 Comparison Columns -->
+    <!-- Option 1: 현금 단순 보관 (0%) -->
+    <rect x="0" y="0" width="225" height="300" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="0" y="0" width="225" height="44" rx="10" fill="#f1f5f9" />
+    <path d="M0 36 h225 v8 h-225 z" fill="#f1f5f9" />
+    <text x="112" y="28" fill="#475569" font-size="15" font-weight="bold" text-anchor="middle">단순 현금 저축 (0%)</text>
+    
+    <text x="112" y="75" fill="#64748b" font-size="12" text-anchor="middle">10년 납입 원금</text>
+    <text x="112" y="105" fill="#0f172a" font-size="22" font-weight="bold" text-anchor="middle">1억 2,000만 원</text>
+
+    <!-- Visual Bar -->
+    <rect x="40" y="140" width="145" height="90" rx="4" fill="#cbd5e1" />
+    <text x="112" y="190" fill="#475569" font-size="13" font-weight="bold" text-anchor="middle">순수 원금만 축적</text>
+
+    <text x="112" y="255" fill="#ef4444" font-size="12" text-anchor="middle">이자 수익: 0원</text>
+    <text x="112" y="278" fill="#64748b" font-size="11" text-anchor="middle">물가상승 시 실질가치 급락</text>
+
+    <!-- Option 2: 일반 은행 예적금 (연 3.5%) -->
+    <rect x="247" y="0" width="225" height="300" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" />
+    <rect x="0" y="0" width="225" height="44" rx="10" fill="#eff6ff" transform="translate(247, 0)" />
+    <path d="M0 36 h225 v8 h-225 z" fill="#eff6ff" transform="translate(247, 0)" />
+    <text x="360" y="28" fill="#1d4ed8" font-size="15" font-weight="bold" text-anchor="middle">은행 적금 (연 3.5%)</text>
+    
+    <text x="360" y="75" fill="#64748b" font-size="12" text-anchor="middle">10년 뒤 만기 총액</text>
+    <text x="360" y="105" fill="#1d4ed8" font-size="22" font-weight="bold" text-anchor="middle">1억 4,300만 원</text>
+
+    <!-- Visual Bar -->
+    <rect x="287" y="140" width="145" height="90" rx="4" fill="#bfdbfe" />
+    <rect x="287" y="125" width="145" height="15" rx="4" fill="#60a5fa" />
+    <text x="360" y="185" fill="#1e40af" font-size="13" font-weight="bold" text-anchor="middle">원금 1.2억</text>
+    <text x="360" y="205" fill="#2563eb" font-size="11" text-anchor="middle">+ 세후이자 2,300만원</text>
+
+    <text x="360" y="255" fill="#1d4ed8" font-size="12" font-weight="bold" text-anchor="middle">이자 수익: 약 2,300만 원</text>
+    <text x="360" y="278" fill="#64748b" font-size="11" text-anchor="middle">물가상승률 방어 수준</text>
+
+    <!-- Option 3: 인덱스 복리 투자 (연 7.0%) -->
+    <rect x="495" y="0" width="225" height="300" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="2" />
+    <rect x="0" y="0" width="225" height="44" rx="10" fill="#ecfdf5" transform="translate(495, 0)" />
+    <path d="M0 36 h225 v8 h-225 z" fill="#ecfdf5" transform="translate(495, 0)" />
+    <text x="607" y="28" fill="#047857" font-size="15" font-weight="bold" text-anchor="middle">적립식 복리 (연 7.0%)</text>
+    
+    <text x="607" y="75" fill="#64748b" font-size="12" text-anchor="middle">10년 뒤 미래 자산</text>
+    <text x="607" y="105" fill="#047857" font-size="24" font-weight="bold" text-anchor="middle">1억 7,300만 원</text>
+
+    <!-- Visual Bar -->
+    <rect x="535" y="140" width="145" height="90" rx="4" fill="#a7f3d0" />
+    <rect x="535" y="95" width="145" height="45" rx="4" fill="#34d399" />
+    <text x="607" y="180" fill="#065f46" font-size="13" font-weight="bold" text-anchor="middle">원금 1.2억</text>
+    <text x="607" y="200" fill="#047857" font-size="12" font-weight="bold" text-anchor="middle">+ 복리수익 5,300만원</text>
+
+    <text x="607" y="255" fill="#047857" font-size="13" font-weight="bold" text-anchor="middle">복리 수익: 약 5,300만 원</text>
+    <text x="607" y="278" fill="#059669" font-size="11" font-weight="bold" text-anchor="middle">적금 대비 3,000만 원 추가 수익!</text>
+  </g>
+</svg>
