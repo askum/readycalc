@@ -15,9 +15,11 @@
         {
           "heading": "찬바람 불면 켜는 온열 가전, 왜 고지서에는 생각보다 많이 찍힐까?",
           "image": {
-            "src": "/assets/images/magazine/winter-appliances-power-comparison.svg",
-            "alt": "겨울철 난방 가전 소비전력 및 월 전기요금 비교 차트",
-            "caption": "소비전력 140W 전기장판은 월 8천 원 수준이지만, 2,000W 전기히터는 월 15만 원의 요금 폭탄이 될 수 있습니다."
+            "src": "/assets/images/magazine/winter-heating-appliances-photo.jpg",
+            "alt": "겨울철 침실 침대 위에 놓인 전기요·온수매트와 온도 조절기",
+            "caption": "따뜻한 침실 온열 매트는 소비전력이 낮아 밤새 틀어도 전기요금 부담이 적습니다.",
+            "width": 960,
+            "height": 540
           },
           "paragraphs": [
             "겨울철 기온이 영하로 떨어지면 도시가스 난방비 걱정에 보일러 온도를 낮추고 전기장판이나 온수매트, 온풍기를 꺼내 드는 가정이 많습니다. '가스비 아끼려다 전기세 폭탄 맞았다'는 하소연이 해마다 반복되는 이유는 가전제품 뒷면에 적힌 '소비전력(W)'의 차이를 간과하기 때문입니다.",
@@ -28,9 +30,11 @@
         {
           "heading": "전기요금 폭탄의 핵심 원인: 주택용 누진제 3단계 구조",
           "image": {
-            "src": "/assets/images/magazine/electricity-progressive-tax-steps.svg",
-            "alt": "주택용 전기요금 누진제 3단계 구조 및 요금 폭탄 원리 다이어그램",
-            "caption": "월 사용량이 450kWh를 초과하면 기본요금이 8배로 뛰고 전력량 단가도 1구간 대비 2.6배 급증합니다."
+            "src": "/assets/images/magazine/winter-electric-heater-meter-photo.jpg",
+            "alt": "거실 콘센트 전력 측정 플러그에 연결된 소형 전기히터",
+            "caption": "작고 가벼운 전기히터는 소비전력이 1,800~2,000W에 달해 누진제 3구간 진입을 부르는 주범입니다.",
+            "width": 960,
+            "height": 540
           },
           "paragraphs": [
             "가전제품의 설명서에 적힌 '월 예상 전기요금'만 믿고 안심해서는 안 됩니다. 제조사가 표시하는 요금은 보통 '기본 사용량이 거의 없는 단독 상태'를 가정한 최저 단가 기준이기 때문입니다. 대한민국 주택용 전력은 사용량이 늘어날수록 단가가 기하급수적으로 비싸지는 '3단계 누진제'를 적용합니다.",
@@ -50,9 +54,11 @@
         {
           "heading": "겨울철 난방비 30% 아끼는 실전 골든룰 3가지",
           "image": {
-            "src": "/assets/images/magazine/winter-heating-cost-saving-tips.svg",
-            "alt": "겨울철 난방비 30% 아끼는 실전 골든룰 3가지",
-            "caption": "보일러 외출모드 유지, 매트리스 아래 단열재 깔기, 실내 습도 50% 유지가 핵심입니다."
+            "src": "/assets/images/magazine/winter-cozy-energy-saving-photo.jpg",
+            "alt": "가습기와 두꺼운 러그, 실내 온도 조절기가 갖춰진 겨울철 아늑한 침실",
+            "caption": "실내 습도를 40~60%로 유지하고 바닥 단열과 적정 온도를 맞추면 체감 온도가 높아져 난방비를 크게 줄일 수 있습니다.",
+            "width": 960,
+            "height": 540
           },
           "paragraphs": [
             "가스비와 전기세를 둘 다 잡으면서 겨울을 따뜻하게 보내려면 가전제품의 작동 원리를 똑똑하게 조합해야 합니다.",

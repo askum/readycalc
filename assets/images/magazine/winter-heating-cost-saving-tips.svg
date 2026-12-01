@@ -12,16 +12,16 @@
 
     <!-- Tip 2 -->
     <rect x="0" y="108" width="720" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
-    <circle cx="45" cy="46" r="22" fill="#eff6ff" />
-    <text x="45" y="52" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">2</text>
-    <text x="85" y="36" fill="#0f172a" font-size="16" font-weight="bold">전기장판 아래에 얇은 요나 단열패드를 반드시 깔아두기</text>
-    <text x="85" y="60" fill="#475569" font-size="13">매트리스나 바닥으로 빠져나가는 열 손실을 막으면, 온도 설정을 '중(3단)'에서 '취침(1~2단)'으로 낮춰도 온기가 오래 지속됩니다.</text>
+    <circle cx="45" cy="154" r="22" fill="#eff6ff" />
+    <text x="45" y="160" fill="#1d4ed8" font-size="16" font-weight="bold" text-anchor="middle">2</text>
+    <text x="85" y="144" fill="#0f172a" font-size="16" font-weight="bold">전기장판 아래에 얇은 요나 단열패드를 반드시 깔아두기</text>
+    <text x="85" y="168" fill="#475569" font-size="13">매트리스나 바닥으로 빠져나가는 열 손실을 막으면, 온도 설정을 '중(3단)'에서 '취침(1~2단)'으로 낮춰도 온기가 오래 지속됩니다.</text>
 
     <!-- Tip 3 -->
     <rect x="0" y="216" width="720" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
-    <circle cx="45" cy="46" r="22" fill="#fef3c7" />
-    <text x="45" y="52" fill="#d97706" font-size="16" font-weight="bold" text-anchor="middle">3</text>
-    <text x="85" y="36" fill="#0f172a" font-size="16" font-weight="bold">가습기를 함께 틀어 실내 습도 40~60% 유지하기</text>
-    <text x="85" y="60" fill="#475569" font-size="13">공기 중 수분이 열을 오래 품어주어 공기 순환이 빨라집니다. 체감 온도가 2~3℃ 올라가 난방 온도를 1도 낮출 수 있습니다.</text>
+    <circle cx="45" cy="262" r="22" fill="#fef3c7" />
+    <text x="45" y="268" fill="#d97706" font-size="16" font-weight="bold" text-anchor="middle">3</text>
+    <text x="85" y="252" fill="#0f172a" font-size="16" font-weight="bold">가습기를 함께 틀어 실내 습도 40~60% 유지하기</text>
+    <text x="85" y="276" fill="#475569" font-size="13">공기 중 수분이 열을 오래 품어주어 공기 순환이 빨라집니다. 체감 온도가 2~3℃ 올라가 난방 온도를 1도 낮출 수 있습니다.</text>
   </g>
 </svg>

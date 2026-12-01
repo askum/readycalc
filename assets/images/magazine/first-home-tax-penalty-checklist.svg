@@ -27,7 +27,7 @@
     <path d="M70 0 h10 v92 h-10 z" fill="#fef2f2" transform="translate(0, 216)" />
     <text x="40" y="268" fill="#dc2626" font-size="16" font-weight="bold" text-anchor="middle">주의 3</text>
     <text x="100" y="252" fill="#991b1b" font-size="16" font-weight="bold">취득 후 3개월 이내 추가 주택 매수 금지</text>
-    <text x="100" y="276" fill="#475569" font-size="13">생애최초 주택을 취득한 뒤 3개월 이내에 추가로 다른 주택(분양권·입주권 포함)을 매수하면 1가구 1주택 실거주 진정성을 인정받지 못합니다.</text>
-    <text x="100" y="294" fill="#ef4444" font-size="12">※ 추징 시 감면세액뿐만 아니라 무신고·과소신고 가산세(10~20%)와 납부지연 가산세가 합산 청구됩니다.</text>
+    <text x="100" y="276" fill="#475569" font-size="12.5">생애최초 주택 취득 후 3개월 안에 다른 주택(분양권 포함)을 사면 감면이 취소됩니다.</text>
+    <text x="100" y="295" fill="#ef4444" font-size="12">※ 추징 시 감면세액뿐만 아니라 가산세(10~20%)와 지연이자가 합산 청구됩니다.</text>
   </g>
 </svg>
