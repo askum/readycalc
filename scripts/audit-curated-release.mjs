@@ -52,5 +52,5 @@ assert.ok(head.includes('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
 assert.equal((await read('ads.txt')).trim(), 'google.com, pub-4297698834736188, DIRECT, f08c47fec0942fa0');
 assert.ok((await read('robots.txt')).includes('Sitemap: https://readytools.kr/sitemap.xml'));
 assert.equal(tools.size, 20);
-assert.equal(articles.length, 24);
-console.log('Curated release verified: 20 tools, 24 magazine articles, SEO, accessibility, local assets, AdSense connection, sitemap and worker routes.');
+assert.equal(articles.length, 25);
+console.log('Curated release verified: 20 tools, 25 magazine articles, SEO, accessibility, local assets, AdSense connection, sitemap and worker routes.');
