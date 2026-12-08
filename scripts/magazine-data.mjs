@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 import { visibility } from './search-visibility.mjs';
 
 const root = resolve(import.meta.dirname, '..');
-const files = ['magazine.json', 'magazine-more.json', 'magazine-more-2.json', 'magazine-life.json', 'magazine-curated-a.json', 'magazine-curated-b.json', 'magazine-added-20261109.json', 'magazine-curated-20261129.json', 'magazine-curated-first-home-acquisition-tax-reduction.json', 'magazine-curated-winter-heating-electric-blanket-cost.json', 'magazine-curated-group-dinner-expense-splitting-guide.json', 'magazine-curated-first-100m-compound-interest-vs-inflation.json', 'magazine-curated-lease-brokerage-fee-jeonse-monthly-guide.json', 'magazine-curated-freelancer-invoice-vat-and-withholding-tax-guide.json'];
+const files = ['magazine.json', 'magazine-more.json', 'magazine-more-2.json', 'magazine-life.json', 'magazine-curated-a.json', 'magazine-curated-b.json', 'magazine-added-20261109.json', 'magazine-curated-20261129.json', 'magazine-curated-first-home-acquisition-tax-reduction.json', 'magazine-curated-winter-heating-electric-blanket-cost.json', 'magazine-curated-group-dinner-expense-splitting-guide.json', 'magazine-curated-first-100m-compound-interest-vs-inflation.json', 'magazine-curated-lease-brokerage-fee-jeonse-monthly-guide.json', 'magazine-curated-freelancer-invoice-vat-and-withholding-tax-guide.json', 'magazine-curated-parcel-box-size-post-office-vs-convenience-store.json', 'magazine-curated-winter-overseas-travel-packing-and-carry-on-rules.json'];
 
 export async function loadMagazineArticles() {
   const groups = await Promise.all(files.map(async (file) => {
