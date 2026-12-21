@@ -9,9 +9,9 @@ const card = (tool, latest = false) => `<a class="tool-card${latest ? ' latest-c
 const homeFile = resolve(root, 'index.html');
 let home = await readFile(homeFile, 'utf8');
 home = home.replace(/\d+ useful tools/i, '20 useful tools');
-home = home.replace(/<meta name="description" content="[^"]+">/, '<meta name="description" content="부동산·대출·전기요금·여행비부터 모임 음식량, 견적서와 QR 생성까지 반복해서 쓰는 20개 생활 도구를 제공합니다. 계산 기준·예시·주의사항을 함께 확인하세요.">');
-home = home.replace(/(<meta property="og:title"[^>]+><meta property="og:description" content=")[^"]+("[^>]+>)/, '$1생활비·여행·금융·업무에 바로 쓰는 20개 생활 도구.$2');
-home = home.replace(/(<meta name="twitter:title"[^>]+><meta name="twitter:description" content=")[^"]+("[^>]+>)/, '$1생활비·여행·금융·업무에 바로 쓰는 20개 생활 도구.$2');
+home = home.replace(/<meta name="description" content="[^"]+">/, '<meta name="description" content="부동산 취득세, 대출 이자, 전기요금, 여행비를 계산하고 견적서와 QR 코드도 만들 수 있어요.">');
+home = home.replace(/(<meta property="og:title"[^>]+><meta property="og:description" content=")[^"]+("[^>]+>)/, '$1부동산 취득세, 대출 이자, 전기요금, 여행비를 계산하고 견적서와 QR 코드도 만들 수 있어요.$2');
+home = home.replace(/(<meta name="twitter:title"[^>]+><meta name="twitter:description" content=")[^"]+("[^>]+>)/, '$1부동산 취득세, 대출 이자, 전기요금, 여행비를 계산하고 견적서와 QR 코드도 만들 수 있어요.$2');
 const newest = curatedTools.filter(({ slug }) => ['loan-calculator','compound-interest-calculator','inflation-calculator','invoice-generator','qr-code-generator'].includes(slug));
 home = home.replace(/<div class="tools-grid latest-grid">[\s\S]*?<\/div><\/div><\/section>/, `<div class="tools-grid latest-grid">${newest.map((tool) => card(tool, true)).join('')}</div></div></section>`);
 const tabs = '<div class="category-tabs" role="group" aria-label="도구 카테고리"><button type="button" data-category-filter="all" aria-controls="calculator-grid" aria-pressed="true">전체</button><button type="button" data-category-filter="food" aria-controls="calculator-grid" aria-pressed="false">🍽️ 식사</button><button type="button" data-category-filter="travel" aria-controls="calculator-grid" aria-pressed="false">🚗 여행</button><button type="button" data-category-filter="money" aria-controls="calculator-grid" aria-pressed="false">💰 돈</button><button type="button" data-category-filter="home" aria-controls="calculator-grid" aria-pressed="false">🏠 생활</button><button type="button" data-category-filter="tools" aria-controls="calculator-grid" aria-pressed="false">🛠️ 도구</button></div>';
