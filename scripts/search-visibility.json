@@ -1,6 +1,6 @@
 {
   "date": "2026-11-09",
-  "criterion": "20 carefully reviewed tools selected for repeat everyday use, including five newly restored finance and utility tools. Selection is based on usefulness, functional completeness, explanatory depth, browser-only processing, and ad-free publication; it is not an AdSense approval guarantee.",
+  "criterion": "Publish all existing tools, preserving archived originals and public URL paths.",
   "indexable": [
     "real-estate-acquisition-tax-calculator",
     "real-estate-brokerage-fee-calculator",
@@ -21,9 +21,7 @@
     "compound-interest-calculator",
     "inflation-calculator",
     "invoice-generator",
-    "qr-code-generator"
-  ],
-  "excluded": [
+    "qr-code-generator",
     "text-tools",
     "developer-tools",
     "color-tools",
@@ -76,6 +74,7 @@
     "dice-roller",
     "random-team-generator"
   ],
+  "excluded": [],
   "ranking": [
     {
       "slug": "real-estate-acquisition-tax-calculator",
@@ -433,6 +432,6 @@
       "affiliate": false
     }
   ],
-  "mode": "withdrawn",
+  "mode": "public",
   "restoreCommit": "f5aa6fdc68320a5bb6ed6f20c7686ba70b7d8b74"
 }

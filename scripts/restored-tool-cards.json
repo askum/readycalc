@@ -1,0 +1,461 @@
+[
+  {
+    "slug": "text-tools",
+    "title": "텍스트 도구",
+    "icon": "📝",
+    "category": "tools",
+    "search": "텍스트 글자수 글자 수 띄어쓰기 대소문자 줄바꿈 중복 줄 가나다 ABC 정렬",
+    "summary": "글자수·대소문자·줄바꿈·중복 줄 정리",
+    "description": "텍스트 도구: 글자수·대소문자·줄바꿈·중복 줄 정리."
+  },
+  {
+    "slug": "developer-tools",
+    "title": "JSON·Base64·URL 도구",
+    "icon": "{ }",
+    "category": "tools developer",
+    "search": "개발 json 제이슨 정리 beautify minify base64 베이스64 url 주소 인코딩 디코딩",
+    "summary": "개발 문자열 정리·인코딩·디코딩",
+    "description": "JSON·Base64·URL 도구: 개발 문자열 정리·인코딩·디코딩."
+  },
+  {
+    "slug": "color-tools",
+    "title": "HEX·RGB 색상 도구",
+    "icon": "🎨",
+    "category": "tools",
+    "search": "색상 컬러 hex rgb 변환 색상 선택기 팔레트 picker hsl 대비",
+    "summary": "색상 선택·코드 변환·대비 확인",
+    "description": "HEX·RGB 색상 도구: 색상 선택·코드 변환·대비 확인."
+  },
+  {
+    "slug": "image-tools",
+    "title": "이미지 크기 변경·압축",
+    "icon": "🖼️",
+    "category": "tools home",
+    "search": "이미지 사진 그림 크기 변경 리사이즈 압축 용량 줄이기 jpg jpeg png webp 변환 회전 뒤집기",
+    "summary": "사진 리사이즈·형식 변환·회전·뒤집기",
+    "description": "이미지 크기 변경·압축: 사진 리사이즈·형식 변환·회전·뒤집기."
+  },
+  {
+    "slug": "cake-size-calculator",
+    "title": "케이크 몇 호?",
+    "icon": "🎂",
+    "category": "food home",
+    "search": "케이크 몇호 호수 크기 인원 생일 돌잔치 디저트",
+    "summary": "인원과 제공 방식에 맞는 케이크 크기 계산",
+    "description": "케이크 몇 호?: 인원과 제공 방식에 맞는 케이크 크기 계산."
+  },
+  {
+    "slug": "developer/url-inspector",
+    "title": "URL Parser·Query String",
+    "icon": "URL",
+    "category": "developer tools",
+    "search": "개발 url parser query string 쿼리스트링 주소 분석 생성",
+    "summary": "URL 구성요소 분석과 쿼리 주소 생성",
+    "description": "URL Parser·Query String: URL 구성요소 분석과 쿼리 주소 생성."
+  },
+  {
+    "slug": "developer/xml-tools",
+    "title": "XML Formatter·JSON 변환",
+    "icon": "XML",
+    "category": "developer tools",
+    "search": "개발 xml formatter 포매터 json 변환 정리",
+    "summary": "XML 문법 검사·정리와 JSON 양방향 변환",
+    "description": "XML Formatter·JSON 변환: XML 문법 검사·정리와 JSON 양방향 변환."
+  },
+  {
+    "slug": "subscription-split-calculator",
+    "title": "구독 서비스 N빵",
+    "icon": "📺",
+    "category": "money home",
+    "search": "구독 서비스 엔빵 n빵 ott 넷플릭스 유튜브 멤버십 가족 공유 절약",
+    "summary": "공식 공유 요금제의 1인당 비용과 절약액 계산",
+    "description": "구독 서비스 N빵: 공식 공유 요금제의 1인당 비용과 절약액 계산."
+  },
+  {
+    "slug": "developer/hash-generator",
+    "title": "Hash Generator",
+    "icon": "#",
+    "category": "developer tools",
+    "search": "개발 hash generator sha 해시 생성 sha256 sha384 sha512",
+    "summary": "Web Crypto로 SHA 해시 요약값 생성",
+    "description": "Hash Generator: Web Crypto로 SHA 해시 요약값 생성."
+  },
+  {
+    "slug": "developer/unicode-inspector",
+    "title": "Unicode Inspector",
+    "icon": "U+",
+    "category": "developer tools",
+    "search": "개발 unicode 유니코드 inspector utf8 utf16 코드 포인트",
+    "summary": "문자의 코드 포인트와 UTF 인코딩 확인",
+    "description": "Unicode Inspector: 문자의 코드 포인트와 UTF 인코딩 확인."
+  },
+  {
+    "slug": "developer/sql-formatter",
+    "title": "SQL Formatter",
+    "icon": "SQL",
+    "category": "developer tools",
+    "search": "개발 sql formatter 포매터 쿼리 정리",
+    "summary": "주요 SQL 절과 키워드를 읽기 좋게 정리",
+    "description": "SQL Formatter: 주요 SQL 절과 키워드를 읽기 좋게 정리."
+  },
+  {
+    "slug": "developer/html-tools",
+    "title": "HTML Formatter·Encoder",
+    "icon": "&lt;/&gt;",
+    "category": "developer tools",
+    "search": "개발 html formatter 포매터 encoder decoder 인코딩 디코딩 엔티티",
+    "summary": "HTML 정리와 엔티티 인코딩·디코딩",
+    "description": "HTML Formatter·Encoder: HTML 정리와 엔티티 인코딩·디코딩."
+  },
+  {
+    "slug": "developer/jwt-decoder",
+    "title": "JWT Decoder",
+    "icon": "JWT",
+    "category": "developer tools",
+    "search": "개발 jwt decoder 토큰 header payload claim 디코더",
+    "summary": "Header·Payload와 발급·만료 시각 확인",
+    "description": "JWT Decoder: Header·Payload와 발급·만료 시각 확인."
+  },
+  {
+    "slug": "developer/timestamp-converter",
+    "title": "Unix Timestamp 변환기",
+    "icon": "⏱",
+    "category": "developer tools",
+    "search": "개발 unix timestamp 타임스탬프 epoch 날짜 시간 변환",
+    "summary": "Unix 초·밀리초와 로컬·UTC 날짜 변환",
+    "description": "Unix Timestamp 변환기: Unix 초·밀리초와 로컬·UTC 날짜 변환."
+  },
+  {
+    "slug": "developer/yaml-json-converter",
+    "title": "YAML ↔ JSON 변환기",
+    "icon": "YML",
+    "category": "developer tools",
+    "search": "개발 yaml yml json 변환 설정 파일",
+    "summary": "기본 YAML 설정과 JSON 데이터 변환",
+    "description": "YAML ↔ JSON 변환기: 기본 YAML 설정과 JSON 데이터 변환."
+  },
+  {
+    "slug": "developer/json-csv-converter",
+    "title": "JSON ↔ CSV 변환기",
+    "icon": "J↔C",
+    "category": "developer tools",
+    "search": "개발 json csv 변환 엑셀 데이터 표",
+    "summary": "객체 배열과 CSV 데이터를 양방향 변환",
+    "description": "JSON ↔ CSV 변환기: 객체 배열과 CSV 데이터를 양방향 변환."
+  },
+  {
+    "slug": "developer/regex-tester",
+    "title": "Regex Tester·Cheatsheet",
+    "icon": ".*",
+    "category": "developer tools",
+    "search": "개발 regex tester 정규식 테스트 치트시트 패턴",
+    "summary": "정규식 일치 위치와 캡처 그룹 검사",
+    "description": "Regex Tester·Cheatsheet: 정규식 일치 위치와 캡처 그룹 검사."
+  },
+  {
+    "slug": "first-birthday-food-calculator",
+    "title": "돌잔치 음식량",
+    "icon": "🎉",
+    "category": "food home",
+    "search": "돌잔치 돌 음식량 첫돌 뷔페 파티 행사",
+    "summary": "성인·아이 인원별 식사와 음료 준비량",
+    "description": "돌잔치 음식량: 성인·아이 인원별 식사와 음료 준비량."
+  },
+  {
+    "slug": "developer/http-mime-reference",
+    "title": "HTTP 상태코드·MIME 조회",
+    "icon": "404",
+    "category": "developer tools",
+    "search": "개발 http 상태코드 status code mime type 확장자 조회",
+    "summary": "응답 코드와 파일 MIME Type 검색",
+    "description": "HTTP 상태코드·MIME 조회: 응답 코드와 파일 MIME Type 검색."
+  },
+  {
+    "slug": "developer/json-diff",
+    "title": "JSON Diff 비교기",
+    "icon": "⇄",
+    "category": "developer tools",
+    "search": "개발 json diff 비교 차이 객체 배열 api",
+    "summary": "두 JSON의 추가·삭제·변경 경로 비교",
+    "description": "JSON Diff 비교기: 두 JSON의 추가·삭제·변경 경로 비교."
+  },
+  {
+    "slug": "developer/subnet-calculator",
+    "title": "IPv4 CIDR·Subnet 계산기",
+    "icon": "/24",
+    "category": "developer tools",
+    "search": "개발 cidr subnet 서브넷 ipv4 네트워크 계산",
+    "summary": "네트워크 범위와 사용 가능 주소 계산",
+    "description": "IPv4 CIDR·Subnet 계산기: 네트워크 범위와 사용 가능 주소 계산."
+  },
+  {
+    "slug": "developer/css-minifier",
+    "title": "CSS Minifier",
+    "icon": "CSS",
+    "category": "developer tools",
+    "search": "개발 css minifier 압축 최소화 주석 공백",
+    "summary": "문자열을 보존하며 주석과 공백 축소",
+    "description": "CSS Minifier: 문자열을 보존하며 주석과 공백 축소."
+  },
+  {
+    "slug": "password-generator",
+    "title": "비밀번호 생성기",
+    "icon": "🔐",
+    "category": "tools",
+    "search": "비밀번호 암호 패스워드 랜덤",
+    "summary": "안전한 무작위 비밀번호 생성",
+    "description": "비밀번호 생성기: 안전한 무작위 비밀번호 생성."
+  },
+  {
+    "slug": "developer/uuid-generator",
+    "title": "UUID v4 생성기",
+    "icon": "ID",
+    "category": "developer tools",
+    "search": "개발 uuid guid v4 랜덤 식별자 생성",
+    "summary": "보안 난수 기반 식별자를 최대 100개 생성",
+    "description": "UUID v4 생성기: 보안 난수 기반 식별자를 최대 100개 생성."
+  },
+  {
+    "slug": "pizza-calculator",
+    "title": "피자 몇 판?",
+    "icon": "🍕",
+    "category": "food",
+    "search": "피자 몇판 주문 배달",
+    "summary": "인원과 사이드 메뉴에 맞는 피자 판 수 계산",
+    "description": "피자 몇 판?: 인원과 사이드 메뉴에 맞는 피자 판 수 계산."
+  },
+  {
+    "slug": "hobby-test",
+    "title": "나에게 맞는 취미 찾기",
+    "icon": "🎨",
+    "category": "test home",
+    "search": "취미 추천 찾기 창작 운동 힐링 학습 성향 테스트",
+    "summary": "성향에 맞는 시작하기 좋은 취미 6가지",
+    "description": "나에게 맞는 취미 찾기: 성향에 맞는 시작하기 좋은 취미 6가지."
+  },
+  {
+    "slug": "spending-style-test",
+    "title": "소비 습관 테스트",
+    "icon": "💳",
+    "category": "test",
+    "search": "소비 습관 계획 경험 절약 즉흥 돈 성향 테스트",
+    "summary": "평소 소비 패턴과 가까운 유형 찾기",
+    "description": "소비 습관 테스트: 평소 소비 패턴과 가까운 유형 찾기."
+  },
+  {
+    "slug": "developer/cron-tools",
+    "title": "Cron 생성기·분석기",
+    "icon": "*/5",
+    "category": "developer tools",
+    "search": "개발 cron 크론 생성 분석 스케줄 일정",
+    "summary": "표준 5필드 Cron 일정 생성과 해석",
+    "description": "Cron 생성기·분석기: 표준 5필드 Cron 일정 생성과 해석."
+  },
+  {
+    "slug": "developer/base-converter",
+    "title": "진법 변환기",
+    "icon": "0x",
+    "category": "developer tools",
+    "search": "개발 진법 변환 2진수 8진수 10진수 16진수 binary hex",
+    "summary": "2~36진수 정수를 손실 없이 변환",
+    "description": "진법 변환기: 2~36진수 정수를 손실 없이 변환."
+  },
+  {
+    "slug": "travel-style-test",
+    "title": "여행 스타일 테스트",
+    "icon": "🧳",
+    "category": "test travel",
+    "search": "여행 스타일 계획 즉흥 미식 휴양 성향 테스트",
+    "summary": "내 여행의 우선순위와 가까운 유형 찾기",
+    "description": "여행 스타일 테스트: 내 여행의 우선순위와 가까운 유형 찾기."
+  },
+  {
+    "slug": "ev-vs-ice-cost-calculator",
+    "title": "EV vs 내연기관 유지비",
+    "icon": "🔋",
+    "category": "travel money electricity",
+    "search": "전기차 ev 내연기관 자동차 유지비 충전비 연료비 유가 세금",
+    "summary": "주행 조건별 연간·5년 자동차 비용 비교",
+    "description": "EV vs 내연기관 유지비: 주행 조건별 연간·5년 자동차 비용 비교."
+  },
+  {
+    "slug": "ai-style-test",
+    "title": "AI 활용 유형 테스트",
+    "icon": "🤖",
+    "category": "test",
+    "search": "ai 인공지능 활용 탐색 자동화 창작 검증 성향 테스트",
+    "summary": "나와 잘 맞는 AI 활용 방식과 팁 찾기",
+    "description": "AI 활용 유형 테스트: 나와 잘 맞는 AI 활용 방식과 팁 찾기."
+  },
+  {
+    "slug": "file-size-converter",
+    "title": "파일 용량 단위 변환",
+    "icon": "💾",
+    "category": "tools",
+    "search": "파일 용량 단위 변환 byte kb mb gb tb kib mib gib 1000 1024",
+    "summary": "십진·이진 단위 차이까지 한 번에 확인",
+    "description": "파일 용량 단위 변환: 십진·이진 단위 차이까지 한 번에 확인."
+  },
+  {
+    "slug": "mbti-test",
+    "title": "MBTI 성향 체크",
+    "icon": "🧩",
+    "category": "test",
+    "search": "mbti 성향 심리 유형 성격 자기이해",
+    "summary": "20개 생활 질문으로 살펴보는 16가지 성향",
+    "description": "MBTI 성향 체크: 20개 생활 질문으로 살펴보는 16가지 성향."
+  },
+  {
+    "slug": "work-style-test",
+    "title": "업무 스타일 테스트",
+    "icon": "💼",
+    "category": "test",
+    "search": "업무 스타일 일 직장 집중 협업 실행 전략 성향 테스트",
+    "summary": "일할 때 드러나는 강점과 협업 방식 찾기",
+    "description": "업무 스타일 테스트: 일할 때 드러나는 강점과 협업 방식 찾기."
+  },
+  {
+    "slug": "international-travel-cost-calculator",
+    "title": "해외여행 경비",
+    "icon": "✈️",
+    "category": "travel money",
+    "search": "해외여행 경비 환율 카드 수수료",
+    "summary": "환율과 카드 수수료까지 원화로 계산",
+    "description": "해외여행 경비: 환율과 카드 수수료까지 원화로 계산."
+  },
+  {
+    "slug": "overseas-purchase-duty-calculator",
+    "title": "해외직구 면세 한도",
+    "icon": "🛒",
+    "category": "travel money tools",
+    "search": "해외직구 알리 테무 면세 관세 관부가세 환율 달러 중국 미국",
+    "summary": "발송국·환율별 면세 기준과 예상 관부가세",
+    "description": "해외직구 면세 한도: 발송국·환율별 면세 기준과 예상 관부가세."
+  },
+  {
+    "slug": "roi-calculator",
+    "title": "투자수익률 ROI",
+    "icon": "📊",
+    "category": "money",
+    "search": "roi 투자수익률 순수익 연환산 수익 금융",
+    "summary": "비용을 반영한 순수익과 연환산 수익률",
+    "description": "투자수익률 ROI: 비용을 반영한 순수익과 연환산 수익률."
+  },
+  {
+    "slug": "image-color-picker",
+    "title": "사진 색상 추출",
+    "icon": "💧",
+    "category": "tools",
+    "search": "사진 이미지 색상 픽셀 추출 스포이트 hex rgb",
+    "summary": "사진을 클릭해 해당 픽셀 색상 확인",
+    "description": "사진 색상 추출: 사진을 클릭해 해당 픽셀 색상 확인."
+  },
+  {
+    "slug": "currency-exchange-calculator",
+    "title": "환전 계산기",
+    "icon": "💱",
+    "category": "travel money",
+    "search": "여행 환전 환율 외화 달러 엔화",
+    "summary": "환율 우대와 수수료를 반영한 수령액 계산",
+    "description": "환전 계산기: 환율 우대와 수수료를 반영한 수령액 계산."
+  },
+  {
+    "slug": "company-dinner-drink-calculator",
+    "title": "회식 술 계산기",
+    "icon": "🍻",
+    "category": "food",
+    "search": "회식 술 소주 맥주 음주",
+    "summary": "소주·맥주와 생수 준비량 계산",
+    "description": "회식 술 계산기: 소주·맥주와 생수 준비량 계산."
+  },
+  {
+    "slug": "color-picker",
+    "title": "색상 선택기",
+    "icon": "🖌️",
+    "category": "tools",
+    "search": "색상 컬러 선택기 picker hex rgb hsl",
+    "summary": "브라우저 팔레트에서 색상을 골라 코드 확인",
+    "description": "색상 선택기: 브라우저 팔레트에서 색상을 골라 코드 확인."
+  },
+  {
+    "slug": "citation-generator",
+    "title": "참고문헌 생성기",
+    "icon": "📚",
+    "category": "tools",
+    "search": "참고문헌 인용 citation apa mla chicago 도서 논문 웹사이트",
+    "summary": "APA·MLA·Chicago 형식 초안 만들기",
+    "description": "참고문헌 생성기: APA·MLA·Chicago 형식 초안 만들기."
+  },
+  {
+    "slug": "color-palette-extractor",
+    "title": "사진 색상 팔레트 추출",
+    "icon": "🌈",
+    "category": "tools",
+    "search": "사진 이미지 색상 팔레트 대표색 추출",
+    "summary": "사진에서 대표 색상 5~8개 추출",
+    "description": "사진 색상 팔레트 추출: 사진에서 대표 색상 5~8개 추출."
+  },
+  {
+    "slug": "emoji-picker",
+    "title": "이모지 검색·복사",
+    "icon": "😀",
+    "category": "tools",
+    "search": "이모지 이모티콘 emoji 검색 복사 표정 사람 동물 음식 여행 사물 기호",
+    "summary": "카테고리별 이모지를 찾아 한 번에 복사",
+    "description": "이모지 검색·복사: 카테고리별 이모지를 찾아 한 번에 복사."
+  },
+  {
+    "slug": "readability-checker",
+    "title": "문장 가독성 분석기",
+    "icon": "📖",
+    "category": "tools",
+    "search": "문장 가독성 글자수 단어 문장 문단 flesch 한글 영문",
+    "summary": "한글 기초 통계와 영문 가독성 지표",
+    "description": "문장 가독성 분석기: 한글 기초 통계와 영문 가독성 지표."
+  },
+  {
+    "slug": "exif-remover",
+    "title": "사진 EXIF 개인정보 제거",
+    "icon": "🛡️",
+    "category": "tools",
+    "search": "사진 이미지 exif 개인정보 gps 메타데이터 제거",
+    "summary": "JPG 메타데이터 확인 후 제거본 저장",
+    "description": "사진 EXIF 개인정보 제거: JPG 메타데이터 확인 후 제거본 저장."
+  },
+  {
+    "slug": "pet-treat-dehydration-calculator",
+    "title": "반려동물 간식 수율",
+    "icon": "🐾",
+    "category": "food home",
+    "search": "반려동물 강아지 고양이 수제 간식 건조기 닭가슴살 수율",
+    "summary": "생재료의 건조 후 중량과 소분 개수 예상",
+    "description": "반려동물 간식 수율: 생재료의 건조 후 중량과 소분 개수 예상."
+  },
+  {
+    "slug": "color-converter",
+    "title": "HEX·RGB·HSL 변환기",
+    "icon": "🎨",
+    "category": "tools",
+    "search": "색상 컬러 hex rgb hsl 변환 코드",
+    "summary": "세 가지 색상 형식을 서로 변환하고 복사",
+    "description": "HEX·RGB·HSL 변환기: 세 가지 색상 형식을 서로 변환하고 복사."
+  },
+  {
+    "slug": "dice-roller",
+    "title": "온라인 주사위",
+    "icon": "🎲",
+    "category": "tools home",
+    "search": "온라인 주사위 dice d6 d8 d10 d12 d20 랜덤",
+    "summary": "종류와 개수를 골라 안전한 난수로 굴리기",
+    "description": "온라인 주사위: 종류와 개수를 골라 안전한 난수로 굴리기."
+  },
+  {
+    "slug": "random-team-generator",
+    "title": "랜덤 팀 배정",
+    "icon": "🎲",
+    "category": "home tools",
+    "search": "랜덤 팀 조 편성 이름 섞기",
+    "summary": "이름을 섞어 인원 차이가 적은 팀으로 배정",
+    "description": "랜덤 팀 배정: 이름을 섞어 인원 차이가 적은 팀으로 배정."
+  }
+]

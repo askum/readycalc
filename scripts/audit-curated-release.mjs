@@ -21,6 +21,7 @@ for (const slug of visibility.indexable) {
   const description = html.match(/<meta\s+name="description"\s+content="([^"]+)"/)?.[1];
   assert.ok(title && !titles.has(title), `${slug}: title missing or duplicate`); titles.add(title);
   assert.ok(description && !descriptions.has(description), `${slug}: description missing or duplicate`); descriptions.add(description);
+  assert.ok([...description].length <= 80, `${slug}: description over 80 characters`);
   assert.ok(html.includes(`<link rel="canonical" href="https://readytools.kr/${slug}/">`), `${slug}: canonical`);
   assert.ok(html.includes(`property="og:url" content="https://readytools.kr/${slug}/"`), `${slug}: og:url`);
   assert.ok(html.includes(`property="og:image" content="https://readytools.kr/assets/og/${slug.replaceAll('/', '-')}.png"`), `${slug}: og:image`);
@@ -51,6 +52,6 @@ assert.ok(head.includes('ca-pub-4297698834736188'), 'AdSense account missing');
 assert.ok(head.includes('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'), 'AdSense loader missing');
 assert.equal((await read('ads.txt')).trim(), 'google.com, pub-4297698834736188, DIRECT, f08c47fec0942fa0');
 assert.ok((await read('robots.txt')).includes('Sitemap: https://readytools.kr/sitemap.xml'));
-assert.equal(tools.size, 20);
-assert.equal(articles.length, 32);
-console.log('Curated release verified: 20 tools, 32 magazine articles, SEO, accessibility, local assets, AdSense connection, sitemap and worker routes.');
+assert.equal(tools.size, visibility.indexable.length, 'duplicate tool slug');
+assert.equal(new Set(articles.map(({ slug }) => slug)).size, articles.length, 'duplicate magazine slug');
+console.log(`Public release verified: ${tools.size} tools, ${articles.length} magazine articles, SEO, accessibility, local assets, AdSense connection, sitemap and worker routes.`);
