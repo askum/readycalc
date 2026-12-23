@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360">
+  <rect width="960" height="360" rx="24" fill="#eef6f0"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#163b32" text-anchor="middle">
+    <text x="480" y="76" font-size="37" font-weight="700">사진 용량 줄이기, 이렇게 시작해요</text>
+    <g fill="#fff"><rect x="44" y="125" width="255" height="166" rx="18"/><rect x="353" y="125" width="255" height="166" rx="18"/><rect x="662" y="125" width="255" height="166" rx="18"/></g>
+    <g font-size="29" font-weight="700"><text x="171" y="185">원본 보관</text><text x="480" y="185">크기와 품질 설정</text><text x="789" y="185">저장본 확인</text></g>
+    <g font-size="24"><text x="171" y="239">4032 × 3024</text><text x="480" y="239">1600px · JPG 82%</text><text x="789" y="239">1MB 이하인지 확인</text></g>
+    <g font-size="32"><text x="326" y="216">→</text><text x="635" y="216">→</text></g>
+  </g>
+</svg>
